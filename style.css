@@ -1,0 +1,118 @@
+
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap');
+        
+        :root {
+            --primary: #9F2A7E;
+        }
+        
+        body {
+            font-family: 'Poppins', system-ui, sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), 
+                            url('https://lh3.googleusercontent.com/gps-cs-s/AHVAweoib1chIDsdrZAFP6Mf8xpf0Cz6TY_-UJXGKdjThjjauoVTZCT8CTWHMILSZps48PSQZMYYd7iXrsi7hmHoci18tL33kEaOJD3EQTRCs3DtveyGNHkXzlQZ7ClRrB6EzR3yJAzo6w=s680-w680-h510-rw');
+            background-size: cover;
+            background-position: center;
+            background-attachment: scroll;
+        }
+
+        .nav-link {
+            position: relative;
+            transition: all 0.3s;
+        }
+        
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: var(--primary);
+            transition: width 0.3s;
+        }
+        
+        .nav-link:hover:after,
+        .nav-link.active:after {
+            width: 100%;
+        }
+
+        .service-card {
+            transition: all 0.4s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px -10px rgba(159, 42, 126, 0.2);
+        }
+
+        .gallery-img {
+            transition: transform 0.5s ease, filter 0.4s ease;
+        }
+        
+        .gallery-img:hover {
+            transform: scale(1.08);
+            filter: brightness(1.15);
+        }
+
+        .review-card {
+            transition: transform 0.3s ease;
+        }
+        
+        .review-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .floating-whatsapp {
+            animation: float 3.5s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-18px); }
+        }
+
+        /* Mobile optimizations */
+        @media (max-width: 640px) {
+            .hero-bg {
+                background-attachment: scroll;
+                background-position: center 30%;
+            }
+            
+            h1.text-7xl, h1.text-8xl {
+                font-size: 3.5rem;
+                line-height: 1.05;
+            }
+            
+            .heading-font.text-6xl {
+                font-size: 2.8rem;
+            }
+            
+            .text-5xl {
+                font-size: 2.5rem;
+            }
+            
+            section {
+                padding-top: 5rem !important;
+                padding-bottom: 5rem !important;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-bg {
+                background-position: center 40%;
+            }
+            
+            h1.text-7xl, h1.text-8xl {
+                font-size: 3rem;
+            }
+            
+            .heading-font.text-6xl {
+                font-size: 2.5rem;
+            }
+        }
